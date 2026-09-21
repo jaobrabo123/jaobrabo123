@@ -46,7 +46,7 @@ Meu foco principal é a construção de sistemas que não sejam apenas funcionai
 ## 🌟 Projetos em Destaque
 
 ### 📦 [VSRepository](https://www.npmjs.com/package/vsrepo)
-> Uma biblioteca open source inspirada no **JpaRepository**, projetada para simplificar a camada de persistência com Prisma através de métodos inferidos.
+> Uma biblioteca open source inspirada no **JpaRepository**, projetada para simplificar a camada de persistência.
 
 - **Diferenciais**: Type Inference automático, Métodos dinâmicos, Segurança, Praticidade.
 - **Exemplo**: `userRepository.findByEmail(email);`
